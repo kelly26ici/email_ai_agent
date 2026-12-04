@@ -13,7 +13,7 @@ def format_email(subject: str, sender_name: str, body: str, user_name: str) -> s
     cleaned_sender = clean_text(sender_name)
     cleaned_user = clean_text(user_name)
     cleaned_body = body.strip()
-
+    """Remove extra whitespace and unwanted newlines"""
     if cleaned_body.lower().startswith("subject:"):
         lines = cleaned_body.splitlines()
         cleaned_body = "\n".join(lines[1:]).strip()
