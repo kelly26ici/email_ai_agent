@@ -1,0 +1,1 @@
+"""Future agent responsible for summarizing email content and threads."""

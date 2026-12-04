@@ -1,0 +1,1 @@
+"""Shared state definitions for the future agent workflow."""

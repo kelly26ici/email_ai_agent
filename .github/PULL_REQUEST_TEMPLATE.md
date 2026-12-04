@@ -1,3 +1,4 @@
+
 ## Summary
 
 <!-- What does this PR change, and why? -->
@@ -12,9 +13,10 @@ Closes #
 
 ## Testing
 
-- [ ] Tests added or updated where appropriate
-- [ ] Relevant tests/checks run
-- [ ] Manual testing completed where needed
+- [ ] Unit tests
+- [ ] Integration tests
+- [ ] Manual testing
+- [ ] Relevant tests/checks executed
 
 **Commands and results:**
 

@@ -1,0 +1,1 @@
+"""Future agent responsible for drafting email responses."""
