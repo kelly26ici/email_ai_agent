@@ -14,7 +14,11 @@ def review_email(email: dict, response: str) -> str:
     print("\nGenerated Response:\n")
     print(response)
 
-    user_input = input("\nDo you want to make any changes to the response? (y/n): ").strip().lower()
+    user_input = (
+        input("\nDo you want to make any changes to the response? (y/n): ")
+        .strip()
+        .lower()
+    )
     if user_input == "y":
         modified_response = input("\nEnter the corrected response: ")
         return modified_response
