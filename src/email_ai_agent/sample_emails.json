@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "from": "samplehello@gmail.com",
+    "subject": "Schedule",
+    "body": "Hello, I hope this email finds you well. I wanted to discuss our upcoming project schedule. Are you available for a meeting next week to go over the details?",
+    "timestamp": "2023-10-01T10:00:00Z"
+  }
+]
